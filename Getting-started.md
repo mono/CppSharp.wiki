@@ -23,6 +23,7 @@ Git repository urls found here: [http://llvm.org/docs/GettingStarted.html#git-mi
 CppSharp needs to be built with a corresponding revision of LLVM and Clang. To see which Git mirror revision of each of these to check out and build with CppSharp, see these files:
 
 LLVM - <CppSharp>\build\LLVM-commit
+
 Clang - <CppSharp>\build\Clang-commit
 
 ## Compiling on Windows/Visual Studio
