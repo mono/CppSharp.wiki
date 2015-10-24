@@ -20,11 +20,10 @@ Git repository urls found here: [http://llvm.org/docs/GettingStarted.html#git-mi
 3. Clone Clang to `<CppSharp>\deps\llvm\tools\clang`
 4. Create directory `<CppSharp>\deps\llvm\build`
 
-Last revisions known to work:
+CppSharp needs to be built with a corresponding revision of LLVM and Clang. To see which Git mirror revision of each of these to check out and build with CppSharp, see these files:
 
-LLVM `r230176` / Git mirror revision `0e8abfa6ed986c892ec723236e32e78fd9c47b88`.
-
-Clang `r230160` / Git mirror revision `3457cd5516ac741fa106623d9578f5ac88593f4d`.
+LLVM - <CppSharp>\build\LLVM-commit
+Clang - <CppSharp>\build\Clang-commit
 
 ## Compiling on Windows/Visual Studio
 
