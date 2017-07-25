@@ -1,6 +1,6 @@
 # Getting started
 
-From an higher level overview, CppSharp will take a bunch of user-provided C/C++
+From a higher level overview, CppSharp will take a bunch of user-provided C/C++
 headers and generate either C++/CLI or C# code that can be compiled into a
 regular .NET assembly.
 
