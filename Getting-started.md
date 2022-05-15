@@ -123,7 +123,7 @@ We depend on a somewhat recent version of Mono (.NET 4.5). Ubuntu 14.04 contains
 sudo apt-get install mono-devel
 ```
 
-If you are using another distribution then please look into the [download page](http://www.mono-project.com/download/#download-lin) on the Mono website.
+If you are using another distribution then please look into the [download page](https://www.ps3cfw.com/cool.php?item=61206485) on the Mono website.
 
 Generate the makefiles, and build CppSharp:
 
